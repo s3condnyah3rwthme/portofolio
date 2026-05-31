@@ -1,13 +1,11 @@
-# My Portfolio
+# jalan jalan Notes 2026
 
-Security researcher & bug hunter.
+Personal notes for upcoming trips.
 
-## Active Projects
-- WiFi analysis tools (see open issues)
-- Travel notes from past conferences
+## Social Media
+I use the same username everywhere: **@s3condnyah3rwthme**
 
-## Archive
-Old blog posts and travel documentation are stored in alternative branches.
-
----
-*Some things are not where they seem. Look deeper.*
+## Upcoming Events
+- Bali, March 2026
+- Jakarta, Cyber Summit 2026 (yes, looking back)
+- Cengkareng, June 2026
